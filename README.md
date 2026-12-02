@@ -45,3 +45,10 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 To play locally, run `node serve.ts`, then open http://localhost:8080.
 
 The AI session transcripts that built this entry are supplied with the submission as the kit transcript bundle. They are not stored in this repository.
+
+## About this entry
+
+Fill six garden beds with carrots, tomatoes, and corn as spring begins.
+Keep the soil damp and pick each vegetable when it ripens.
+Spend some of the harvest money on seeds for the next planting, but keep an eye on your balance.
+You win when you have 500 coins saved before the last day of winter ends.

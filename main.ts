@@ -1,3 +1,12 @@
+/**
+ * Sunny Acres gives players six garden beds and four seasons to grow a harvest.
+ * We built this entry for the make.fun best gardening game bounty.
+ * The static game lives in game/, with index.html as its front door.
+ * This entrypoint prepares that folder for make.fun to serve.
+ * Each run packages the playable files alongside the garden screenshots
+ * and writes dossier.json to describe the resulting output.
+ */
+
 // Sunny Acres is a gardening game. Plant, water, and harvest crops to earn 500 coins before winter ends.
 // This entry copies the game and screenshots to the output directory and writes dossier.json.
 
@@ -10,9 +19,11 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+const gameDir = join(here, 'game');
+console.log(`Sunny Acres: preparing static game from ${gameDir}`);
 
 mkdirSync(out, { recursive: true });
-cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
+cpSync(gameDir, join(out, 'game'), { recursive: true });
 mkdirSync(join(out, 'screenshots'), { recursive: true });
 if (existsSync(join(here, 'screenshots'))) cpSync(join(here, 'screenshots'), join(out, 'screenshots'), { recursive: true });
 
