@@ -1,0 +1,12 @@
+kit-starter/
+out-local/
+codex.log
+codex.err
+status.txt
+prompt.txt
+runner.ps1
+runner2.ps1
+pkg-result.txt
+pkg.log
+pkg.err
+pkg-prompt.txt
